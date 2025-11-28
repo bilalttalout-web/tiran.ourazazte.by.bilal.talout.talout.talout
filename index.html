@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ouarzazate Football Fields Booking - حجز ملاعب ورزازات</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>Ouarzazate Football Fields Booking<br><span class="arabic-title">حجز ملاعب كرة القدم ورزازات</span></h1>
+            <p>Find your perfect small grass pitch in Ouarzazate.</p>
+            <a href="#fields" class="cta-btn">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </header>
+
+    <main id="fields" class="container">
+        <div class="section-header">
+            <h2>Our Fields</h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="fields-grid">
+            <!-- Field Cards -->
+            <div class="field-card" onclick="openBooking('Ait Kdif Field')">
+                <div class="card-image" style="background-image: url('images/field_ait_kdif.png');">
+                    <div class="card-overlay">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Ait Kdif Field</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Ait Kdif, Ouarzazate</p>
+                    <button class="book-btn">Book Now</button>
+                </div>
+            </div>
+
+            <div class="field-card" onclick="openBooking('Hay Mohammedi Field')">
+                <div class="card-image" style="background-image: url('images/field_hay_mohammedi.png');">
+                    <div class="card-overlay">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Hay Mohammedi Field</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Hay Mohammedi</p>
+                    <button class="book-btn">Book Now</button>
+                </div>
+            </div>
+
+            <div class="field-card" onclick="openBooking('Tamsint Field')">
+                <div class="card-image" style="background-image: url('images/field_tamsint.png');">
+                    <div class="card-overlay">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Tamsint Field</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Tamsint</p>
+                    <button class="book-btn">Book Now</button>
+                </div>
+            </div>
+
+            <div class="field-card" onclick="openBooking('Zawiya Field')">
+                <div class="card-image" style="background-image: url('images/field_zawiya.png');">
+                    <div class="card-overlay">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Zawiya Field</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Zawiya</p>
+                    <button class="book-btn">Book Now</button>
+                </div>
+            </div>
+
+            <div class="field-card" onclick="openBooking('Airport Field')">
+                <div class="card-image" style="background-image: url('images/field_airport.png');">
+                    <div class="card-overlay">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Airport Field</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Near Airport</p>
+                    <button class="book-btn">Book Now</button>
+                </div>
+            </div>
+
+            <div class="field-card" onclick="openBooking('Adlsan Field')">
+                <div class="card-image" style="background-image: url('images/field_adlsan.png');">
+                    <div class="card-overlay">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Adlsan Field</h3>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Adlsan</p>
+                    <button class="book-btn">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeBooking()">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle">Book Field</h2>
+                <p>Select a date and time to reserve your spot.</p>
+            </div>
+
+            <div class="booking-body">
+                <div class="date-selection">
+                    <h3>Select Date</h3>
+                    <div class="dates-scroller" id="datesContainer">
+                        <!-- Dates generated by JS -->
+                    </div>
+                </div>
+
+                <div class="time-selection">
+                    <h3>Available Slots</h3>
+                    <div class="slots-grid" id="slotsContainer">
+                        <!-- Slots generated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 KouraBook. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
